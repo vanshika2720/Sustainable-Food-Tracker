@@ -48,9 +48,9 @@ Task distribution, reviews, and coordination were handled through GitHub issues 
 
 ## 🧠 Technical Implementation
 
-- Built using modern web technologies with a component-based frontend architecture
-- Integrated **OpenFoodFacts API** to fetch real-time food product and nutrition data
-- Implemented eco-score analysis to help users make sustainable food choices
+- Built using modern web technologies with a component-based frontend architecture.
+- Integrated **OpenFoodFacts API** to fetch real-time food product and nutrition data.
+- Implemented eco-score analysis to help users make sustainable food choices.
 - Designed scalable structure to support future features like barcode scanning and gamification
 - Deployed on **Vercel** with environment-based configuration for API access
 
