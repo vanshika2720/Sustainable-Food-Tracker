@@ -26,6 +26,35 @@ A web-based application that helps users make informed food choices by providing
   - Fiber
   - Saturated Fat
 
+
+ ## 👥 Team & Collaboration
+
+This project was developed collaboratively by a team of contributors.
+
+- **Vanshika (Project Lead):**
+  - Project ideation and architecture
+  - API integration and core feature development
+  - Deployment and overall coordination
+
+- **Nishi (Collaborator):**
+  - Reviewed documentation updates
+  - Provided feedback on feature clarity and usability
+
+- **Other Contributors:**
+  - UI enhancements
+  - Testing and minor feature improvements
+
+Task distribution, reviews, and coordination were handled through GitHub issues and pull requests to ensure smooth collaboration.
+
+## 🧠 Technical Implementation
+
+- Built using modern web technologies with a component-based frontend architecture.
+- Integrated **OpenFoodFacts API** to fetch real-time food product and nutrition data.
+- Implemented eco-score analysis to help users make sustainable food choices.
+- Designed scalable structure to support future features like barcode scanning and gamification
+- Deployed on **Vercel** with environment-based configuration for API access
+
+
 ### 📈 Data Visualization
 - **Nutrition Chart**: Interactive bar chart using Chart.js comparing all nutritional values
 
